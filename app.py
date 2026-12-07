@@ -18,7 +18,7 @@ from webdriver_manager.chrome import ChromeDriverManager
 # ==========================================
 # CONFIGURATION (Yahan apna Token dalo)
 # ==========================================
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
+BOT_TOKEN = "9218085984:AAHVuu-n1CAXy2G8aIMb2tIbxbJZ5CMXgJo"
 SITE_URL = "https://d3hsq7.com/?tpl=c&step=phone&pid=plan1&ev=CompleteRegistration"
 
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
